@@ -150,3 +150,85 @@ body {
         font-size: 15px;
     }
 }
+
+/* INTRODUCTION SECTION */
+.introduction {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 8%;
+    background-color: #ffffff;
+}
+
+.intro-image {
+    flex: 1;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.intro-content {
+    flex: 1;
+}
+
+.section-subtitle {
+    color: #0284c7;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.intro-content h2 {
+    color: #075985;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    color: #526273;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.intro-button {
+    display: inline-block;
+    background-color: #075985;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.intro-button:hover {
+    background-color: #0284c7;
+}
+
+/* RESPONSIVE INTRODUCTION */
+@media (max-width: 768px) {
+    .introduction {
+        flex-direction: column;
+        padding: 50px 6%;
+        gap: 30px;
+    }
+
+    .intro-image,
+    .intro-content {
+        width: 100%;
+    }
+
+    .intro-image img {
+        height: 280px;
+    }
+
+    .intro-content h2 {
+        font-size: 28px;
+    }
+}
